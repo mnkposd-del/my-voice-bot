@@ -6,7 +6,7 @@ app.listen(process.env.PORT || 3000);
 const { Client, GatewayIntentBits } = require('discord.js');
 const { joinVoiceChannel, VoiceConnectionStatus, entersState } = require('@discordjs/voice');
 
-const TOKEN = 'MTU3NjE5OTEzMDg4NjQ0NzI5Nw.GZXgIb.ySp90wCXJIwtypIrLwnMY26qLv-zER_hpsJiXU';
+const TOKEN = '.MTU3NjE5OTEzMDg4NjQ0NzI5Nw.G2WzZ4.IWTfbMl3Gmk0qOSsrYLAVbFTcAhccwmochTBmc';
 const GUILD_ID = '1559968953470554163';
 const CHANNEL_ID = '1561330525535207515';
 
